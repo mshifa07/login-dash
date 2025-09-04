@@ -1,0 +1,73 @@
+<!-- DOCUMENTING MAIN HTML FILE STRUCTURE -->
+
+<!-- THE <html> TAG DEFINES THE LANGUAGE AND CHARSET -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- META TAGS FOR CHARACTER SET AND VIEWPORT SETTINGS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velora UI Design</title>
+
+    <!-- LINK TO GOOGLE FONTS AND EXTERNAL FONT AWESOME ICONS -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- MAIN CONTAINER THAT HOLDS BOTH SIDEBAR AND MAIN CONTENT -->
+    <div class="container">
+
+        <!-- SIDEBAR SECTION WITH LOGO AND NAVIGATION BUTTONS -->
+        <aside>
+            <img src="Velora-Institute.png" alt="Velora Logo">
+            <button>Dashboard</button>
+            <button>Registration</button>
+        </aside>
+
+        <!-- MAIN CONTENT AREA FOR STUDENT REGISTRATION -->
+        <div class="main-content">
+
+            <!-- HEADING AND ADD STUDENT BUTTON SECTION -->
+            <div class="check-div">
+                <h1>Student Registrations</h1>
+                <button>Add Student</button>
+            </div>
+
+            <!-- TABLE TO DISPLAY STUDENT DATA -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Username</th>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Email</th>
+                        <th>Active</th>
+                        <th>Last Login</th>
+                        <th>Check</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>AmjadAnsari</td>
+                        <td>Amjad</td>
+                        <td>Ansari</td>
+                        <td>amjad@gmail.com</td>
+                        <td>True</td>
+                        <td>None</td>
+                        <td class="action-icons">
+                            <i class="fas fa-edit edit"></i>
+                            <i class="fas fa-trash delete"></i>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

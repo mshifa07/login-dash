@@ -1,0 +1,493 @@
+/* ---------------------------------------------
+   FONT IMPORTS
+--------------------------------------------- */
+@font-face {
+    font-family: "Riri";
+    src: url("Fonts/Vistera.otf");
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("Fonts/Roboto.ttf");
+}
+
+/* ---------------------------------------------
+   GLOBAL STYLES AND RESET
+--------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+/* Full-page centered layout with background gradient */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('https://plus.unsplash.com/premium_photo-1674652175348-85a9d0bd6a9c?q=80&w=915&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* ---------------------------------------------
+   CONTAINER STYLING
+--------------------------------------------- */
+.container {
+    position: relative;
+    width: 950px;
+    height: 550px;
+    backdrop-filter: blur(20px);
+    margin: 20px;
+    border-radius: 30px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, .2);
+    overflow: hidden;
+}
+
+/* Main headings inside forms */
+.container h1 {
+    text-shadow: 2px 2px 5px white;
+    color: #12324A;
+    font-size: 36px;
+    margin: -10px 0;
+    font-family: 'Roboto';
+    text-transform: uppercase;
+}
+
+/* Social text line */
+.social-text {
+    font-family: 'Roboto';
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 15px 0;
+}
+
+/* Prevent forms from exceeding their container */
+form {
+    width: 100%;
+}
+
+/* ---------------------------------------------
+   FORM BOXES (LOGIN + REGISTER)
+--------------------------------------------- */
+.form-box {
+    position: absolute;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    backdrop-filter: blur(20px);
+    display: flex;
+    align-items: center;
+    color: #333;
+    text-align: center;
+    padding: 40px;
+    z-index: 1;
+    transition: .6s ease-in-out 1.2s, visibility 0s 1s;
+}
+
+/* Slide effect when container has 'active' class */
+.container.active .form-box {
+    right: 50%;
+}
+
+/* Hide registration form initially */
+.form-box.register {
+    visibility: hidden;
+}
+
+/* Show registration form on 'active' state */
+.container.active .form-box.register {
+    visibility: visible;
+}
+
+/* ---------------------------------------------
+   INPUT STYLING
+--------------------------------------------- */
+.input-box {
+    position: relative;
+    margin: 25px 0;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 15px 50px 15px 20px;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(4, 71, 109, 0.733) 100%);
+    border-radius: 0 2rem 2rem 0;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Placeholder styling inside inputs */
+.input-box input::placeholder {
+    font-size: 14px;
+    color: #202240;
+    font-weight: 500;
+    font-family: 'Roboto';
+    text-transform: uppercase;
+    border: 1px solid white;
+    border-radius: 3rem;
+    padding: 0.65rem 1.2rem;
+}
+
+/* Input icon inside input box */
+.input-icon {
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #13334C;
+    background: linear-gradient(195deg, rgba(19, 51, 76, 1) 0%, rgba(0, 0, 0, 1) 100%);
+    color: white;
+    border: 2px solid white;
+    border-radius: 50%;
+    width: 51px;
+    height: 51px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+/* ---------------------------------------------
+   FORGOT PASSWORD LINK
+--------------------------------------------- */
+.forgot-link {
+    margin: -15px 0 15px;
+}
+
+.forgot-link a {
+    font-family: 'Roboto';
+    font-size: 14px;
+    color: #202240;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+/* ---------------------------------------------
+   BUTTON STYLING
+--------------------------------------------- */
+.btn {
+    width: 100%;
+    height: 48px;
+    background: linear-gradient(135deg, rgba(224, 224, 235, 1) 0%, rgba(255, 255, 255, 1) 100%);
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-family: 'Roboto';
+    text-transform: uppercase;
+    color: #202240;
+    font-weight: 700;
+}
+
+/* ---------------------------------------------
+   SOCIAL ICONS
+--------------------------------------------- */
+.social-icons {
+    display: flex;
+    justify-content: center;
+}
+
+.social-icons a {
+    display: inline-flex;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 8px;
+}
+
+/* ---------------------------------------------
+   CHECKBOX SECTION
+--------------------------------------------- */
+.checkbox-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 12px 0;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #202240;
+    font-family: 'Roboto';
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+.checkbox-wrapper a {
+    color: #12324A;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* ---------------------------------------------
+   TOGGLE PANEL STYLING
+--------------------------------------------- */
+.toggle-box {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+/* Overlay animation */
+.toggle-box::before {
+    content: '';
+    position: absolute;
+    left: -250%;
+    width: 300%;
+    height: 100%;
+    border-radius: 2rem;
+    z-index: 2;
+    transition: 1.8s ease-in-out;
+    /* background color is set via gradient in .welcome-box */
+}
+
+.container.active .toggle-box::before {
+    left: 50%;
+}
+
+/* Individual toggle panels */
+.toggle-panel {
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    padding: 1rem;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    transition: .6s ease-in-out;
+}
+
+/* Left panel positioning */
+.toggle-panel.toggle-left {
+    left: 0;
+    transition-delay: 1.2s;
+}
+
+.container.active .toggle-panel.toggle-left {
+    left: -50%;
+    transition-delay: .6s;
+}
+
+/* Right panel positioning */
+.toggle-panel.toggle-right {
+    right: -50%;
+    transition-delay: .6s;
+}
+
+.container.active .toggle-panel.toggle-right {
+    right: 0;
+    transition-delay: 1.2s;
+}
+
+/* Button inside toggle panels */
+.toggle-panel .btn {
+    width: 160px;
+    height: 46px;
+    background: transparent;
+    border: 2px solid #fff;
+    box-shadow: none;
+}
+
+/* ---------------------------------------------
+   WELCOME PANEL CONTENT
+--------------------------------------------- */
+.welcome-box {
+    width: 100%;
+    height: 100%;
+    background: #13334C;
+    background: linear-gradient(195deg, rgba(19, 51, 76, 1) 0%, rgba(0, 0, 0, 1) 100%);
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Welcome text content layout */
+.welcome-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 2rem;
+    height: 100%;
+}
+
+/* Logo wrapper */
+.logo-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Brand logo image */
+.brand-logo {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Brand name text */
+.brand-name {
+    font-family: 'Riri', serif;
+    font-size: 85px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1;
+}
+
+/* Greeting text */
+.greeting {
+    font-size: 2rem;
+    font-weight: 500;
+    font-family: 'Roboto';
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+/* Subtext message */
+.sub-text {
+    padding: 0.5rem 0;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: 'Roboto';
+    text-transform: uppercase;
+    color: #ffffff;
+    opacity: 0.9;
+    margin-bottom: 8px;
+}
+
+/* Buttons in welcome content */
+.welcome-content .btn.register-btn,
+.welcome-content .btn.login-btn {
+    width: 100%;
+    background: transparent;
+    border: 1.5px solid #fff;
+    color: #fff;
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.welcome-content .btn.register-btn:hover,
+.welcome-content .btn.login-btn:hover {
+    background: #fff;
+    color: #202240;
+}
+
+/* ---------------------------------------------
+   RESPONSIVE DESIGN - TABLET & MOBILE
+--------------------------------------------- */
+@media screen and (max-width: 650px) {
+    .container {
+        height: calc(100vh - 40px);
+    }
+
+    .form-box {
+        bottom: 0;
+        width: 100%;
+        height: 70%;
+    }
+
+    .container.active .form-box {
+        right: 0;
+        bottom: 30%;
+    }
+
+    .toggle-box::before {
+        left: 0;
+        top: -270%;
+        width: 100%;
+        height: 300%;
+        border-radius: 20vw;
+    }
+
+    .container.active .toggle-box::before {
+        left: 0;
+        top: 70%;
+    }
+
+    .toggle-panel {
+        width: 100%;
+        height: 30%;
+    }
+
+    .toggle-panel.toggle-left {
+        top: 0;
+    }
+
+    .container.active .toggle-panel.toggle-left {
+        top: -30%;
+    }
+
+    .toggle-panel.toggle-right {
+        right: 0;
+        bottom: -30%;
+    }
+
+    .container.active .toggle-panel.toggle-right {
+        bottom: 0;
+    }
+
+    .brand-logo {
+        max-width: 140px;
+    }
+
+    .brand-name {
+        font-size: 65px;
+    }
+
+    .greeting {
+        font-size: 1.2rem;
+    }
+
+    .sub-text {
+        font-size: 10px;
+    }
+
+    .welcome-content .btn.register-btn,
+    .welcome-content .btn.login-btn {
+        font-size: 14px;
+        max-width: 160px;
+        padding: 8px 16px;
+    }
+
+    .welcome-box {
+        min-height: 37vh;
+        padding: 1rem 0;
+    }
+
+    .toggle-panel {
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .welcome-content {
+        padding: 1rem;
+    }
+}

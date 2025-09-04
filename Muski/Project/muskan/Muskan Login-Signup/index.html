@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta tags for character encoding and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title -->
+    <title>Login/Signup Form</title>
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome icons CDN for using social and form icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- Main container for the entire layout -->
+    <div class="container">
+
+        <!-- Login Form -->
+        <div class="form-box login">
+            <form action="#">
+                <h1>Login</h1>
+
+                <!-- Username field with icon -->
+                <div class="input-box">
+                    <input type="text" placeholder="Username" required>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+
+                <!-- Password field with icon -->
+                <div class="input-box">
+                    <input type="password" placeholder="Password" required>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                </div>
+
+                <!-- Forgot password link -->
+                <div class="forgot-link">
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <!-- Submit login button -->
+                <button type="submit" class="btn">Login</button>
+
+                <!-- Social media prompt -->
+                <p class="social-text">Follow Us On Social Platforms</p>
+
+                <!-- Social media icons -->
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-snapchat"></i></a>
+                    <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </form>
+        </div>
+
+        <!-- Registration Form -->
+        <div class="form-box register">
+            <form action="#">
+                <h1>Registration</h1>
+
+                <!-- Full name input -->
+                <div class="input-box">
+                    <input type="text" placeholder="Enter Your firstname" required>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-signature"></i>
+                    </div>
+                </div>
+                
+                <!-- Mobile number input -->
+                <div class="input-box">
+                    <input type="text" placeholder="Enter Your lastname" required>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-signature"></i>
+                    </div>
+                </div>
+
+                <!-- Username input -->
+                <div class="input-box">
+                    <input type="text" placeholder="Enter your email" required>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+
+                <!-- Password input -->
+                <div class="input-box">
+                    <input type="password" placeholder="Create Password" required>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                </div>
+
+                <!-- Terms and conditions checkbox -->
+                <div class="checkbox-wrapper">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">
+                        I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <!-- Submit registration button -->
+                <button type="submit" class="btn">Register</button>
+            </form>
+        </div>
+
+        <!-- Toggle Panels for switching between Login and Register -->
+        <div class="toggle-box">
+
+            <!-- Left panel shown on login form -->
+            <div class="toggle-panel toggle-left">
+                <div class="welcome-box">
+                    <div class="welcome-content">
+                        <!-- Brand logo -->
+                        <div class="logo-wrapper">
+                            <img src="Velora-Institute.png" alt="Riri Nails Logo" class="brand-logo">
+                        </div>
+
+                        <!-- Brand text -->
+                        <h2 class="brand-name">VELORA INSTITUTE</h2>
+
+                        <!-- Greeting and CTA -->
+                        <p class="greeting">HELLO, WELCOME!</p>
+                        <small class="sub-text">DON'T HAVE AN ACCOUNT?</small>
+
+                        <!-- Button to switch to registration form -->
+                        <button class="btn register-btn">REGISTER</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right panel shown on registration form -->
+            <div class="toggle-panel toggle-right">
+                <div class="welcome-box">
+                    <div class="welcome-content">
+                        <!-- Brand logo (alternate path) -->
+                        <div class="logo-wrapper">
+                            <img src="Velora-Institute.png" alt="Riri Nails Logo" class="brand-logo">
+                        </div>
+
+                        <!-- Brand text -->
+                        <h2 class="brand-name">Velora institute</h2>
+
+                        <!-- Greeting and CTA -->
+                        <p class="greeting">Welcome Back!</p>
+                        <small class="sub-text">Already have an account?</small>
+
+                        <!-- Button to switch to login form -->
+                        <button class="btn login-btn">Login</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- External JavaScript file for toggle functionality -->
+    <script src="script.js"></script>
+</body>
+
+</html>

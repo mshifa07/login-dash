@@ -1,0 +1,286 @@
+/* GENERAL STYLES FOR THE PAGE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY STYLE INCLUDING BACKGROUND IMAGE AND FONT FAMILY */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    height: 100vh;
+    background: url('https://plus.unsplash.com/premium_photo-1725400811474-0a8720cb0227?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* CONTAINER THAT HOLDS BOTH SIDEBAR AND MAIN CONTENT */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    height: 100%;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* SIDEBAR STYLES, INCLUDES LOGO AND BUTTONS */
+aside {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    color: white;
+}
+
+/* SIDEBAR LOGO IMAGE STYLE */
+aside img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* BUTTON STYLES IN SIDEBAR */
+aside button {
+    width: 100%;
+    padding: 10px 20px;
+    margin: 10px 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* BUTTON HOVER EFFECT IN SIDEBAR */
+aside button:hover {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* MAIN CONTENT STYLE INCLUDING BACKDROP AND PADDING */
+.main-content {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* STYLE FOR THE TABLE, TO DISPLAY STUDENT DATA */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+/* TABLE HEADER STYLES */
+th,
+td {
+    padding: 12px;
+    text-align: left;
+}
+
+/* TABLE HEADER STYLE */
+th {
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px);
+    color: white;
+}
+
+/* TABLE DATA CELLS STYLE */
+td {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    color: white;
+}
+
+/* FLEXBOX FOR THE HEADING AND ADD STUDENT BUTTON */
+.check-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* ADDITIONAL STYLING FOR THE BUTTON NEXT TO THE HEADING */
+.check-div button {
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* BUTTON HOVER EFFECT NEXT TO THE HEADING */
+.check-div button:hover {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* FLEXBOX FOR EDIT AND DELETE ICONS */
+.action-icons {
+    display: flex;
+    gap: 10px;
+}
+
+/* ICON STYLES FOR EDIT AND DELETE */
+.action-icons i {
+    cursor: pointer;
+    font-size: 18px;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* EDIT ICON STYLE */
+.action-icons .edit {
+    color: white;
+}
+
+/* DELETE ICON STYLE */
+.action-icons .delete {
+    color: white;
+}
+
+/* RESPONSIVE DESIGN FOR MOBILE SCREENS */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    /* STYLES FOR THE CHECK DIV TO STACK VERTICALLY */
+    .check-div {
+        display: block;
+    }
+
+    /* FULL WIDTH BUTTON ON MOBILE */
+    .check-div button {
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+.button {
+    padding: 15px 20px;
+    font-size: 16px;
+    background: transparenr;
+    border: none;
+    position: relative;
+    color: #f0f0f0;
+    z-index: 1;
+}
+
+.button::after,
+.button::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: -99999;
+    transition: all .4s;
+}
+
+.button::before {
+    transform: translate(0%, 0%);
+    width: 100%;
+    height: 100%;
+    background: #393334;
+    background: linear-gradient(90deg, rgba(57, 51, 52, 0) 0%, rgba(0, 0, 0, 1) 100%);
+    border-radius: 10px;
+}
+
+.button::after {
+    transform: translate(10px, 10px);
+    width: 35px;
+    height: 35px;
+    background: #ffffff15;
+    backdrop-filter: blur(5px);
+    border-radius: 50px;
+}
+
+.button:hover::before {
+    transform: translate(5%, 20%);
+    width: 110%;
+    height: 110%;
+}
+
+.button:hover::after {
+    border-radius: 10px;
+    transform: translate(0, 0);
+    width: 100%;
+    height: 100%;
+}
+
+.button:active::after {
+    transition: 0s;
+    transform: translate(0, 5%);
+}
+
+.separate{
+    background: #393334;
+background: linear-gradient(90deg, rgba(57, 51, 52, 1) 0%, rgb(255, 255, 255) 100%);
+}
+
+
+
+
+
+.separate {
+    padding: 15px 20px;
+    font-size: 16px;
+    background: transparenr;
+    border: none;
+    position: relative;
+    color: #f0f0f0;
+    z-index: 1;
+}
+
+.separate::after,
+.separate::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: -99999;
+    transition: all .4s;
+}
+
+.separate::before {
+    transform: translate(0%, 0%);
+    width: 100%;
+    height: 100%;
+    background: #393334;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.257) 0%, rgb(0, 0, 0) 100%);
+    border-radius: 10px;
+}
+
+.separate::after {
+    transform: translate(10px, 10px);
+    width: 35px;
+    height: 35px;
+    background: #ffffff15;
+    backdrop-filter: blur(5px);
+    border-radius: 50px;
+}
+
+.separate:hover::before {
+    transform: translate(5%, 20%);
+    width: 110%;
+    height: 110%;
+}
+
+.separate:hover::after {
+    border-radius: 10px;
+    transform: translate(0, 0);
+    width: 100%;
+    height: 100%;
+}
+
+.separate:active::after {
+    transition: 0s;
+    transform: translate(0, 5%);
+}
